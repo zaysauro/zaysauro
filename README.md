@@ -121,6 +121,18 @@ AI Research · Documentation
 </tr>
 </table>
 
+## Games & interactive experiences
+
+### [Santa Pancadaria](https://santa-pancadaria.vercel.app/)
+
+**Original 2D beat ’em up — in active development**
+
+A side-scrolling arcade brawler starring Bruno and Miyuki, with five stages, boss fights, enemy AI, combos, weapons, destructible objects, and mobile touch controls. The project is being built for the web today, with a future native-style retro edition planned for SNES homebrew and emulators.
+
+TypeScript · Phaser 3 · Vite · Web Audio API · Python asset pipeline
+
+*Play the current web build: [santa-pancadaria.vercel.app](https://santa-pancadaria.vercel.app/). The source repository is currently private.*
+
 ## Products & applied software
 
 I also build software around operational problems and real business workflows:
