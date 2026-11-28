@@ -39,6 +39,17 @@ I enjoy working across the stack: product thinking, UX, frontend, backend, datab
 <tr>
 <td width="50%" valign="top">
 
+### [PokéDeck](https://github.com/zaysauro/pokedeck)
+
+**Pokédex collectible, Pokémon TCG collection & team builder**
+
+A polished Pokémon experience with the complete National Pokédex, detailed species pages, real TCG cards, personal collections, shareable six-Pokémon decks, and defensive/offensive team analysis. Built with a modern Next.js stack and client-side IndexedDB persistence.
+
+Next.js 15 · React 19 · TypeScript · Tailwind CSS 4 · PokéAPI · TCGdex
+
+</td>
+<td width="50%" valign="top">
+
 ### [Vozual](https://github.com/zaysauro/Vozual)
 
 **Context-aware animated captions**
