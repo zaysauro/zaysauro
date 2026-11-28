@@ -65,9 +65,9 @@ JavaScript · Three.js · HTML · 3D
 
 ### [Leonida Continued (Mandy)](https://github.com/zaysauro/mandy)
 
-**Open-source project contribution**
+**Open-source compatibility research**
 
-Following and contributing to a community project focused on native Windows execution and compatibility research.
+Exploring a community-led project focused on native Windows execution, compatibility engineering, and graphics translation.
 
 C++ · Windows · Vulkan
 
