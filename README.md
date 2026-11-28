@@ -2,94 +2,182 @@
 
 # Bruno Hamed Zayed
 
-### Full-Stack Developer · AI Systems Builder · SaaS & Apple Platform Developer
+### Software Engineer · AI Engineer · Product Builder
 
-**I turn ideas into usable software — from intelligent systems and business platforms to native apps and interactive 3D experiences.**
+**Building intelligent software, AI-powered products, and practical tools for people and businesses.**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-111827?style=for-the-badge&logo=githubpages&logoColor=white)](https://github.com/zaysauro/bruno.github.io)
-[![App Store](https://img.shields.io/badge/App_Store-My_Apps-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/us/developer/bruno-hamed-zayed/id1849881033)
-[![Kumo](https://img.shields.io/badge/Kumo-Products-16A34A?style=for-the-badge&logo=vercel&logoColor=white)](https://www.sistemakumo.com.br)
+[![GitHub](https://img.shields.io/badge/GitHub-zaysauro-181717?style=for-the-badge&logo=github)](https://github.com/zaysauro)
+[![App Store](https://img.shields.io/badge/App_Store-Developer-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/us/developer/bruno-hamed-zayed/id1849881033)
+[![Kumo](https://img.shields.io/badge/Kumo-Software-16A34A?style=for-the-badge)](https://www.sistemakumo.com.br)
 
 </div>
 
 ---
 
-## About
+## About me
 
-I'm an independent software developer and product builder focused on turning complex, real-world problems into practical software.
+I'm an independent software engineer and product builder. I design, develop, and improve software from the first architectural decision to the working product.
 
-My work now spans **full-stack engineering, AI agents and LLM orchestration, local AI, automation, native Apple development, data platforms, audio intelligence, and interactive 3D**. I work across the product lifecycle: architecture, interface design, backend services, databases, integrations, testing, and deployment.
+My current work combines **full-stack engineering, AI agents and LLM orchestration, local and multimodal AI, SaaS platforms, automation, Apple development, audio intelligence, and interactive 3D**.
 
-I build for both people and businesses, with a strong interest in privacy-aware, locally runnable AI systems and tools that can operate across different platforms.
+I enjoy working across the stack: product thinking, UX, frontend, backend, databases, APIs, infrastructure, testing, and deployment. I am particularly interested in AI systems that are useful, secure, privacy-aware, and capable of running locally as well as in the cloud.
 
-**Open to remote software engineering opportunities** involving full-stack development, AI applications, developer tools, and product engineering.
+**Open to remote opportunities** in software engineering, AI engineering, full-stack development, and product engineering.
 
-## Current focus
+## Current engineering focus
 
-- **AI engineering:** LLM orchestration, autonomous agents, local inference, MCP integrations, multimodal workflows, and knowledge systems.
-- **Full-stack & SaaS:** multi-tenant applications, APIs, authentication, PostgreSQL, business automation, and production-oriented architecture.
-- **Audio & accessibility:** speech transcription, voice/prosody analysis, sound events, and context-aware animated captions.
-- **3D & spatial experiences:** browser-based 3D scenes, interactive property tours, and immersive interfaces.
-- **Apple platforms:** native app development and cross-device experiences.
+- **AI systems:** LLM orchestration, autonomous agents, tool calling, MCP servers, local inference, RAG, and multimodal workflows.
+- **Application engineering:** TypeScript, React, Next.js, Python, FastAPI, Swift, and API-first architecture.
+- **SaaS & data:** multi-tenant systems, PostgreSQL, Supabase, authentication, Row-Level Security, and business intelligence.
+- **Audio & accessibility:** transcription, speech analysis, prosody, sound-event detection, and expressive captions.
+- **3D & spatial web:** Three.js, interactive visualization, browser-based 3D, and immersive experiences.
+- **Cross-platform:** macOS, Windows, web, and iOS development.
 
-## Selected projects
+## Featured work
 
-| Project | What it explores |
-| :--- | :--- |
-| **[Vozual](https://github.com/zaysauro/Vozual)** | Context-aware animated captions combining transcription, voice prosody, emotion cues, and sound events. |
-| **[Elevato Andaluz · 3D Tour](https://github.com/zaysauro/andaluz3d)** | Interactive 3D real-estate tour built with HTML, JavaScript, and Three.js. |
-| **[Portfolio & experiments](https://github.com/zaysauro?tab=repositories)** | A growing collection of software, prototypes, and engineering experiments. |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Products I'm building
+### [Vozual](https://github.com/zaysauro/Vozual)
 
-| Product | Focus |
-| :--- | :--- |
-| **[Kumo](https://www.sistemakumo.com.br)** | An ecosystem of accessible software for small businesses. |
-| **MeuCaixa** | Point of sale, inventory, finance, and store operations. |
-| **Kumo CRM / Amparo** | Lead management, sales workflows, and real-estate operations. |
-| **MeuPedido** | Restaurant and food-service operations. |
-| **MeuSebo** | Bookstore and secondhand-book inventory workflows. |
-| **NaBagagem** | Travel planning and exploration. |
+**Context-aware animated captions**
 
-Some commercial products and R&D projects are developed in private repositories. Their descriptions here represent product direction, not a claim that their source code is public or that every planned feature is complete.
+A captioning system that combines transcription, voice prosody, vocal cues, and sound events to communicate not only what was said, but how it was said.
 
-## Technical skills
+Python · JavaScript · Audio · Accessibility
 
-**Languages**  
-TypeScript · JavaScript · Python · Swift · SQL · HTML · CSS
+</td>
+<td width="50%" valign="top">
 
-**Frontend & application development**  
-React · Next.js · SwiftUI · Three.js · Responsive UI · Web applications · Native iOS
+### [Elevato Andaluz · 3D Tour](https://github.com/zaysauro/andaluz3d)
 
-**Backend, databases & APIs**  
-FastAPI · Node.js · PostgreSQL · Supabase · Neon · REST APIs · Authentication · Multi-tenant architecture · Row-Level Security
+**Interactive real-estate visualization**
 
-**AI & intelligent systems**  
-LLM applications · LLM orchestration · AI agents · Local inference · Ollama · MCP · RAG concepts · Multimodal AI · Computer vision workflows · Speech-to-text · Audio analysis
+A browser-based 3D apartment tour reconstructed from architectural reference material.
 
-**Infrastructure & engineering tools**  
+JavaScript · Three.js · HTML · 3D
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Leonida Continued (Mandy)](https://github.com/zaysauro/mandy)
+
+**Open-source project contribution**
+
+Following and contributing to a community project focused on native Windows execution and compatibility research.
+
+C++ · Windows · Vulkan
+
+</td>
+<td width="50%" valign="top">
+
+### [OpenBot Workspace](https://github.com/zaysauro/openbot-workspace)
+
+**AI automation experiments**
+
+A workspace for experimenting with agentic workflows, tool integrations, and AI-assisted development.
+
+AI Agents · Automation · Integrations
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Audio Bridge](https://github.com/zaysauro/audio-bridge)
+
+**Audio tooling**
+
+Experiments and utilities for routing and working with audio between applications.
+
+Audio · Desktop · Tooling
+
+</td>
+<td width="50%" valign="top">
+
+### [CL4R1T4S](https://github.com/zaysauro/CL4R1T4S)
+
+**AI transparency research**
+
+A research-oriented repository exploring system prompts, model behavior, and AI transparency.
+
+AI Research · Documentation
+
+</td>
+</tr>
+</table>
+
+## Products & applied software
+
+I also build software around operational problems and real business workflows:
+
+- **[Kumo](https://www.sistemakumo.com.br)** — a family of software products for small businesses.
+- **MeuCaixa** — point of sale, inventory, cash flow, and store operations.
+- **Amparo / Kumo CRM** — lead management and real-estate sales workflows.
+- **MeuPedido** — restaurant and food-service operations.
+- **MeuSebo** — bookstore and secondhand-book inventory workflows.
+- **NaBagagem** — travel planning and exploration.
+
+Some products are maintained in private repositories. Product descriptions indicate their intended scope and do not imply that every feature is complete or open source.
+
+## Technical toolkit
+
+### Languages
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+### Frontend & application development
+React · Next.js · SwiftUI · Three.js · Responsive interfaces · Native iOS · Web applications
+
+### Backend, data & APIs
+Python · FastAPI · Node.js · PostgreSQL · Supabase · Neon · REST APIs · Authentication · Multi-tenant architecture · Row-Level Security
+
+### AI & intelligent systems
+LLM applications · LLM orchestration · AI agents · Local inference · Ollama · MCP · RAG · Multimodal AI · Computer vision · Speech-to-text · Audio analysis
+
+### Infrastructure & delivery
 Git · GitHub · Docker · Redis · Keycloak · Vercel · CI/CD · Linux · macOS · Windows · API integrations
 
-**3D, media & accessibility**  
-Three.js · Web-based 3D · Interactive visualization · Whisper ecosystem · Audio signal analysis · Caption rendering
+### Media, audio & 3D
+Whisper ecosystem · Audio signal analysis · Prosody · Caption rendering · Three.js · Interactive 3D visualization
 
-## Apps on the App Store
+## GitHub activity
 
-I also build and publish applications for Apple's platforms.
+<div align="center">
 
-**[Browse my apps on the App Store →](https://apps.apple.com/us/developer/bruno-hamed-zayed/id1849881033)**
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=zaysauro&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaysauro&layout=compact&hide_border=true&langs_count=8" alt="Most used languages" />
 
-## Engineering principles
+</div>
 
-- **Build around real problems:** useful outcomes matter more than technology for its own sake.
-- **Own the whole product:** connect UX, application logic, data, integrations, and delivery.
-- **Design for security:** prioritize access control, tenant isolation, privacy, and safe defaults.
-- **Make systems practical:** value maintainability, clear documentation, tests, and observable behavior.
-- **Keep experimenting:** explore emerging technologies and turn promising ideas into working prototypes.
+<div align="center">
 
-## Explore
+[![GitHub Streak](https://streak-stats.demolab.com?user=zaysauro&hide_border=true)](https://git.io/streak-stats)
 
-**[Repositories](https://github.com/zaysauro?tab=repositories)** · **[Portfolio](https://github.com/zaysauro/bruno.github.io)** · **[App Store](https://apps.apple.com/us/developer/bruno-hamed-zayed/id1849881033)** · **[Kumo](https://www.sistemakumo.com.br)**
+</div>
+
+## Apps & links
+
+- **[My App Store developer page](https://apps.apple.com/us/developer/bruno-hamed-zayed/id1849881033)**
+- **[All repositories](https://github.com/zaysauro?tab=repositories)**
+- **[Portfolio repository](https://github.com/zaysauro/bruno.github.io)**
+- **[Kumo website](https://www.sistemakumo.com.br)**
+
+## How I work
+
+- Solve real problems and optimize for useful outcomes.
+- Take ownership across product, code, data, and delivery.
+- Treat security, privacy, and access control as engineering requirements.
+- Prefer maintainable architecture, tests, documentation, and observable systems.
+- Experiment with emerging technology, then turn the useful parts into working software.
 
 ---
 
