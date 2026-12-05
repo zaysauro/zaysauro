@@ -3,10 +3,10 @@
 # Hi, I'm Bruno 👋
 
 <a href="https://github.com/zaysauro">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=16A34A&center=true&vCenter=true&width=620&lines=Software+Engineer+%C2%B7+AI+Engineer+%C2%B7+Product+Builder;I+turn+real+problems+into+shipped+software;Next.js+%C2%B7+Python+%C2%B7+Swift+%C2%B7+AI+agents;Local-first%2C+privacy-aware+tools" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=16A34A&center=true&vCenter=true&width=620&lines=AI+Engineer+%C2%B7+Data+Analyst+%C2%B7+Product+Builder;Claude+%C2%B7+Qwen+%C2%B7+GPT+%E2%80%94+LLMs+in+production;From+raw+data+to+AI-powered+products;Local-first%2C+privacy-aware+tools" alt="Typing SVG" />
 </a>
 
-**Building intelligent software, AI-powered products and practical tools for people and businesses.**
+**Data analyst turned AI engineer, building LLM-powered products, agents and data tools for people and businesses.**
 <br/>Founder of [Kumo](https://www.sistemakumo.com.br) · Apple developer · Based in Brazil 🇧🇷
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-bruno.github.io-111827?style=for-the-badge&logo=githubpages&logoColor=white)](https://github.com/zaysauro/bruno.github.io)
@@ -14,20 +14,27 @@
 [![Kumo](https://img.shields.io/badge/Kumo-Software-16A34A?style=for-the-badge)](https://www.sistemakumo.com.br)
 [![Open to work](https://img.shields.io/badge/Open_to-remote_work-F59E0B?style=for-the-badge)](#-lets-talk)
 
+![AI Engineer](https://img.shields.io/badge/AI_Engineer-Claude_·_Qwen_·_GPT-D97757?style=flat-square)
+![Data](https://img.shields.io/badge/Background-Data_Analyst_·_Power_BI-F2C811?style=flat-square)
+
 </div>
 
 ---
 
 ## 🧭 About me
 
-I'm an independent software engineer and product builder. I take software from the first architectural decision to a working product in people's hands: product thinking, UX, frontend, backend, databases, infrastructure and deployment.
+I started as a **data analyst**, building dashboards, financial reports and DAX models in Power BI, and today I work as an **AI engineer**. That background shapes how I build: start from the data, measure what matters, and ship AI that solves a real business problem.
+
+I specialize in **large language models** — mainly **Anthropic Claude**, **Qwen** (including running it locally) and **OpenAI GPT** — and in turning them into agents, MCP tools, RAG pipelines and products that people actually use. I also take software end to end: product, UX, frontend, backend, databases and deployment.
 
 Right now I'm most excited about **AI systems that are useful, secure and privacy-aware**, ideally able to run **locally** as well as in the cloud.
 
 ```ts
 const bruno = {
-  building:   ["AI agents & MCP tools", "local-first apps", "SaaS for small businesses"],
-  stack:      ["TypeScript", "Next.js", "Python", "Swift", "PostgreSQL"],
+  role:       "AI Engineer (ex-Data Analyst)",
+  llms:       ["Claude", "Qwen", "GPT"],
+  building:   ["AI agents & MCP tools", "RAG over business data", "SaaS for small businesses"],
+  stack:      ["Python", "TypeScript", "Next.js", "SQL", "Power BI"],
   exploring:  ["local inference", "audio intelligence", "spatial / 3D web"],
   openTo:     "remote roles in software, AI and product engineering",
 };
@@ -173,12 +180,21 @@ Software for real business workflows:
 ![Neon](https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=postgresql&logoColor=black)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-**AI**<br/>
+**AI & LLMs**<br/>
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Qwen](https://img.shields.io/badge/Qwen-615CED?style=flat-square)
+![OpenAI GPT](https://img.shields.io/badge/OpenAI_GPT-412991?style=flat-square&logo=openai&logoColor=white)
 ![LLM agents](https://img.shields.io/badge/LLM_agents-111827?style=flat-square)
 ![MCP](https://img.shields.io/badge/MCP-111827?style=flat-square)
 ![RAG](https://img.shields.io/badge/RAG-111827?style=flat-square)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 ![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white)
+
+**Data & analytics**<br/>
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
 **Infra & delivery**<br/>
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
@@ -207,7 +223,7 @@ Software for real business workflows:
 
 ## 🤝 Let's talk
 
-Open to **remote opportunities** in software engineering, AI engineering, full-stack and product engineering, and to interesting collaborations.
+Open to **remote opportunities** in AI engineering, LLM applications, data and analytics engineering, and full-stack/product engineering, and to interesting collaborations.
 
 📬 Reach me through [Kumo](https://www.sistemakumo.com.br/#contato) · 📱 [My apps](https://apps.apple.com/us/developer/bruno-hamed-zayed/id1849881033) · ⭐ If something here helps you, a star means a lot.
 
