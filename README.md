@@ -1,211 +1,222 @@
 <div align="center">
 
-# Bruno Hamed Zayed
+# Hi, I'm Bruno 👋
 
-### Software Engineer · AI Engineer · Product Builder
+<a href="https://github.com/zaysauro">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=16A34A&center=true&vCenter=true&width=620&lines=Software+Engineer+%C2%B7+AI+Engineer+%C2%B7+Product+Builder;I+turn+real+problems+into+shipped+software;Next.js+%C2%B7+Python+%C2%B7+Swift+%C2%B7+AI+agents;Local-first%2C+privacy-aware+tools" alt="Typing SVG" />
+</a>
 
-**Building intelligent software, AI-powered products, and practical tools for people and businesses.**
+**Building intelligent software, AI-powered products and practical tools for people and businesses.**
+<br/>Founder of [Kumo](https://www.sistemakumo.com.br) · Apple developer · Based in Brazil 🇧🇷
 
-[![GitHub](https://img.shields.io/badge/GitHub-zaysauro-181717?style=for-the-badge&logo=github)](https://github.com/zaysauro)
+[![Portfolio](https://img.shields.io/badge/Portfolio-bruno.github.io-111827?style=for-the-badge&logo=githubpages&logoColor=white)](https://github.com/zaysauro/bruno.github.io)
 [![App Store](https://img.shields.io/badge/App_Store-Developer-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/us/developer/bruno-hamed-zayed/id1849881033)
 [![Kumo](https://img.shields.io/badge/Kumo-Software-16A34A?style=for-the-badge)](https://www.sistemakumo.com.br)
+[![Open to work](https://img.shields.io/badge/Open_to-remote_work-F59E0B?style=for-the-badge)](#-lets-talk)
 
 </div>
 
 ---
 
-## About me
+## 🧭 About me
 
-I'm an independent software engineer and product builder. I design, develop, and improve software from the first architectural decision to the working product.
+I'm an independent software engineer and product builder. I take software from the first architectural decision to a working product in people's hands: product thinking, UX, frontend, backend, databases, infrastructure and deployment.
 
-My current work combines **full-stack engineering, AI agents and LLM orchestration, local and multimodal AI, SaaS platforms, automation, Apple development, audio intelligence, and interactive 3D**.
+Right now I'm most excited about **AI systems that are useful, secure and privacy-aware**, ideally able to run **locally** as well as in the cloud.
 
-I enjoy working across the stack: product thinking, UX, frontend, backend, databases, APIs, infrastructure, testing, and deployment. I am particularly interested in AI systems that are useful, secure, privacy-aware, and capable of running locally as well as in the cloud.
+```ts
+const bruno = {
+  building:   ["AI agents & MCP tools", "local-first apps", "SaaS for small businesses"],
+  stack:      ["TypeScript", "Next.js", "Python", "Swift", "PostgreSQL"],
+  exploring:  ["local inference", "audio intelligence", "spatial / 3D web"],
+  openTo:     "remote roles in software, AI and product engineering",
+};
+```
 
-**Open to remote opportunities** in software engineering, AI engineering, full-stack development, and product engineering.
-
-## Current engineering focus
-
-- **AI systems:** LLM orchestration, autonomous agents, tool calling, MCP servers, local inference, RAG, and multimodal workflows.
-- **Application engineering:** TypeScript, React, Next.js, Python, FastAPI, Swift, and API-first architecture.
-- **SaaS & data:** multi-tenant systems, PostgreSQL, Supabase, authentication, Row-Level Security, and business intelligence.
-- **Audio & accessibility:** transcription, speech analysis, prosody, sound-event detection, and expressive captions.
-- **3D & spatial web:** Three.js, interactive visualization, browser-based 3D, and immersive experiences.
-- **Cross-platform:** macOS, Windows, web, and iOS development.
-
-## Featured work
+## 🚀 Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [PokéDeck](https://github.com/zaysauro/pokedeck)
+### 🃏 [PokéDeck](https://github.com/zaysauro/pokedeck)
+A collectible Pokédex and team builder: every species, real TCG cards, fanned six-card decks and type analysis.
 
-**Pokédex collectible, Pokémon TCG collection & team builder**
+`Next.js 15` `React 19` `Tailwind 4` `PokéAPI`
 
-A polished Pokémon experience with the complete National Pokédex, detailed species pages, real TCG cards, personal collections, shareable six-Pokémon decks, and defensive/offensive team analysis. Built with a modern Next.js stack and client-side IndexedDB persistence.
-
-Next.js 15 · React 19 · TypeScript · Tailwind CSS 4 · PokéAPI · TCGdex
-
-</td>
-<td width="50%" valign="top">
-
-### [Vozual](https://github.com/zaysauro/Vozual)
-
-**Context-aware animated captions**
-
-A captioning system that combines transcription, voice prosody, vocal cues, and sound events to communicate not only what was said, but how it was said.
-
-Python · JavaScript · Audio · Accessibility
+[**▶ Live demo**](https://pokedeck.sistemakumo.com.br)
 
 </td>
 <td width="50%" valign="top">
 
-### [Elevato Andaluz · 3D Tour](https://github.com/zaysauro/andaluz3d)
+### 📺 [Tubo](https://github.com/zaysauro/tubo)
+YouTube with only the channels you follow. No Shorts, no recommendations, no ads. Native on macOS and Windows.
 
-**Interactive real-estate visualization**
+`Swift` `SwiftUI` `C#` `.NET 8` `WebView2`
 
-A browser-based 3D apartment tour reconstructed from architectural reference material.
-
-JavaScript · Three.js · HTML · 3D
+[**⬇ Download**](https://github.com/zaysauro/tubo/releases)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [Leonida Continued (Mandy)](https://github.com/zaysauro/mandy)
+### 🗣️ [Vozual](https://github.com/zaysauro/Vozual)
+Living captions for Deaf viewers: subtitles that grow when someone shouts, shrink when they whisper and flag background sounds.
 
-**Open-source compatibility research**
-
-Exploring a community-led project focused on native Windows execution, compatibility engineering, and graphics translation.
-
-C++ · Windows · Vulkan
+`Python` `Whisper` `librosa` `Accessibility`
 
 </td>
 <td width="50%" valign="top">
 
-### [OpenBot Workspace](https://github.com/zaysauro/openbot-workspace)
+### 🎬 [CapCutter](https://github.com/zaysauro/open-capcutter)
+A local-first, offline video editor. Your footage never leaves your machine.
 
-**AI automation experiments**
-
-A workspace for experimenting with agentic workflows, tool integrations, and AI-assisted development.
-
-AI Agents · Automation · Integrations
+`React` `TypeScript` `IndexedDB` `Tauri (planned)`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [Audio Bridge](https://github.com/zaysauro/audio-bridge)
+### 🗄️ [Local Data Lake](https://github.com/zaysauro/local_data_lake)
+Turns a folder of PDFs and spreadsheets into one searchable SQLite database, ready for Power BI and AI agents.
 
-**Audio tooling**
-
-Experiments and utilities for routing and working with audio between applications.
-
-Audio · Desktop · Tooling
+`Python` `SQLite FTS5` `pdfplumber` `CustomTkinter`
 
 </td>
 <td width="50%" valign="top">
 
-### [CL4R1T4S](https://github.com/zaysauro/CL4R1T4S)
+### 🎭 [Curitiba em Foco](https://github.com/zaysauro/agenda-cultural-api)
+The city's cultural agenda in one place, scraped automatically, served as a free site and JSON API with zero servers.
 
-**AI transparency research**
+`Python` `GitHub Actions` `GitHub Pages`
 
-A research-oriented repository exploring system prompts, model behavior, and AI transparency.
+[**▶ Live site**](https://zaysauro.github.io/agenda-cultural-api/)
 
-AI Research · Documentation
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💬 [WA Archive](https://github.com/zaysauro/wa-archive)
+A Chrome extension that archives and analyzes WhatsApp Web chats 100% in the browser. No uploads, ever.
+
+`TypeScript` `Manifest V3` `IndexedDB`
+
+</td>
+<td width="50%" valign="top">
+
+### ⭕ [CloseCircle](https://github.com/zaysauro/CloseCircle)
+A private social network for small circles: photos, chats and plans with the people who matter.
+
+`Next.js 15` `Neon` `Drizzle` `Better Auth`
+
+[**▶ Try it**](https://closecircle-one.vercel.app/)
 
 </td>
 </tr>
 </table>
 
-## Games & interactive experiences
+<div align="center">
 
-### [Santa Pancadaria](https://santa-pancadaria.vercel.app/)
+**[→ See all repositories](https://github.com/zaysauro?tab=repositories)**
 
-**Original 2D beat ’em up — in active development**
+</div>
 
-A side-scrolling arcade brawler starring Bruno and Miyuki, with five stages, boss fights, enemy AI, combos, weapons, destructible objects, and mobile touch controls. The project is being built for the web today, with a future native-style retro edition planned for SNES homebrew and emulators.
+## 🕹️ Games & interactive experiences
 
-TypeScript · Phaser 3 · Vite · Web Audio API · Python asset pipeline
+### 🥊 [Santa Pancadaria](https://santa-pancadaria.vercel.app/): an original 2D beat 'em up, in active development
 
-*Play the current web build: [santa-pancadaria.vercel.app](https://santa-pancadaria.vercel.app/). The source repository is currently private.*
+A side-scrolling arcade brawler starring Bruno and Miyuki, with five stages, boss fights, enemy AI, combos, weapons, destructible objects and mobile touch controls. A retro edition for SNES homebrew and emulators is planned.
 
-## Products & applied software
+`TypeScript` `Phaser 3` `Vite` `Web Audio API` · **[▶ Play the web build](https://santa-pancadaria.vercel.app/)** *(source is private for now)*
 
-I also build software around operational problems and real business workflows:
+More small experiments: 💿 [Vinyl Haven](https://github.com/zaysauro/VinylHaven) (a record store with a playable procedural turntable), ✨ [Pokémon Card AR](https://github.com/zaysauro/pokemonvr) (WebAR on real trading cards) and 🚸 [Signs & Society](https://github.com/zaysauro/Durkheim_Game) (learn Durkheim's sociology through Japanese road signs).
 
-- **[Kumo](https://www.sistemakumo.com.br)** — a family of software products for small businesses.
-- **MeuCaixa** — point of sale, inventory, cash flow, and store operations.
-- **Amparo / Kumo CRM** — lead management and real-estate sales workflows.
-- **MeuPedido** — restaurant and food-service operations.
-- **MeuSebo** — bookstore and secondhand-book inventory workflows.
-- **NaBagagem** — travel planning and exploration.
+## 🧰 Products I build at Kumo
 
-Some products are maintained in private repositories. Product descriptions indicate their intended scope and do not imply that every feature is complete or open source.
+Software for real business workflows:
 
-## Technical toolkit
+| Product | What it does |
+|---|---|
+| 🍽️ **[MeuPedido](https://meupedido.sistemakumo.com.br)** | Restaurant POS, kitchen, stock, delivery and cash register ([source](https://github.com/zaysauro/MeuPedido)) |
+| 🧾 **[Meu Caixa](https://meucaixa.sistemakumo.com.br)** | POS, inventory and cash flow for retail |
+| 📇 **[Kumo CRM](https://crm.sistemakumo.com.br)** | Leads, customer service and sales pipeline |
+| 📚 **MeuSebo** | Catalog and stock for used-book stores *(coming soon)* |
+| 🧳 **[NaBagagem](https://nabagagemweb.vercel.app)** | Trip planning and a social travel journal ([source](https://github.com/zaysauro/NaBagagem-Web)) |
 
-### Languages
+<sub>Some products live in private repositories. Descriptions show intended scope and don't imply every feature is complete or open source.</sub>
+
+## 🛠️ Tech stack
+
+**Languages**<br/>
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-### Frontend & application development
-React · Next.js · SwiftUI · Three.js · Responsive interfaces · Native iOS · Web applications
+**Frontend & apps**<br/>
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 
-### Backend, data & APIs
-Python · FastAPI · Node.js · PostgreSQL · Supabase · Neon · REST APIs · Authentication · Multi-tenant architecture · Row-Level Security
+**Backend & data**<br/>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Neon](https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=postgresql&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-### AI & intelligent systems
-LLM applications · LLM orchestration · AI agents · Local inference · Ollama · MCP · RAG · Multimodal AI · Computer vision · Speech-to-text · Audio analysis
+**AI**<br/>
+![LLM agents](https://img.shields.io/badge/LLM_agents-111827?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-111827?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-111827?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white)
 
-### Infrastructure & delivery
-Git · GitHub · Docker · Redis · Keycloak · Vercel · CI/CD · Linux · macOS · Windows · API integrations
+**Infra & delivery**<br/>
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-### Media, audio & 3D
-Whisper ecosystem · Audio signal analysis · Prosody · Caption rendering · Three.js · Interactive 3D visualization
-
-## GitHub activity
+## 📊 GitHub activity
 
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=zaysauro&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaysauro&layout=compact&hide_border=true&langs_count=8" alt="Most used languages" />
 
-</div>
-
-<div align="center">
-
 [![GitHub Streak](https://streak-stats.demolab.com?user=zaysauro&hide_border=true)](https://git.io/streak-stats)
 
 </div>
 
-## Apps & links
+## 🧠 How I work
 
-- **[My App Store developer page](https://apps.apple.com/us/developer/bruno-hamed-zayed/id1849881033)**
-- **[All repositories](https://github.com/zaysauro?tab=repositories)**
-- **[Portfolio repository](https://github.com/zaysauro/bruno.github.io)**
-- **[Kumo website](https://www.sistemakumo.com.br)**
+- **Solve real problems** and optimize for useful outcomes.
+- **Own the whole thing**: product, code, data and delivery.
+- **Security and privacy are requirements**, not features.
+- **Maintainable over clever**: tests, docs and observable systems.
+- **Experiment early**, then turn the useful parts into working software.
 
-## How I work
+## 🤝 Let's talk
 
-- Solve real problems and optimize for useful outcomes.
-- Take ownership across product, code, data, and delivery.
-- Treat security, privacy, and access control as engineering requirements.
-- Prefer maintainable architecture, tests, documentation, and observable systems.
-- Experiment with emerging technology, then turn the useful parts into working software.
+Open to **remote opportunities** in software engineering, AI engineering, full-stack and product engineering, and to interesting collaborations.
+
+📬 Reach me through [Kumo](https://www.sistemakumo.com.br/#contato) · 📱 [My apps](https://apps.apple.com/us/developer/bruno-hamed-zayed/id1849881033) · ⭐ If something here helps you, a star means a lot.
 
 ---
 
 <div align="center">
 
 *Build thoughtfully. Ship consistently. Keep improving.*
+
+<img src="https://komarev.com/ghpvc/?username=zaysauro&color=16A34A&style=flat-square&label=profile+views" alt="Profile views" />
 
 </div>
