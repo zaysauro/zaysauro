@@ -113,6 +113,21 @@ Private work for companies I build with, described without client code or data:
 - 🔎 **Corporate data intelligence**: a private portal that maps company files (PDFs, spreadsheets, BI reports) so AI can find them and answer questions over them.
 - 🏠 **Virtual real-estate assistant**: lead reception and reactivation, being designed to run on local Qwen models so data stays in-house and costs stay low.
 
+## 🎮 Now in development: Santa Pancadaria
+
+<div align="center">
+
+<a href="https://santa-pancadaria.vercel.app/">
+  <img src="assets/santa-pancadaria.gif" alt="Santa Pancadaria gameplay: Bruno and Miyuki brawl through the city, dodge the metro train and knock out the subway boss Faísca" />
+</a>
+
+**An original beat 'em up for the browser**, starring Bruno and Miyuki: five stages, five bosses, combos, weapons and depth movement.
+<br/>Backdrops repainted by local SDXL, gameplay covered by Playwright tests, built with a team of AI agents.
+
+[**▶ Play the web build**](https://santa-pancadaria.vercel.app/) · [**Source code**](https://github.com/zaysauro/SantaPancadaria)
+
+</div>
+
 ## 🧩 Products & experiments
 
 | Project | What it is |
@@ -179,6 +194,11 @@ More experiments: 💿 [Vinyl Haven](https://github.com/zaysauro/VinylHaven) · 
 ## 📈 Consistency
 
 <div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zaysauro/zaysauro/output/github-snake-dark.svg" />
+  <img alt="Snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/zaysauro/zaysauro/output/github-snake.svg" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=zaysauro&mode=weekly&timezone=America/Sao_Paulo&theme=dark&background=transparent&hide_border=true&ring=D97757&fire=D97757&currStreakNum=D97757" />
